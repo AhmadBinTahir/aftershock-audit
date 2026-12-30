@@ -1,0 +1,3622 @@
+{
+ "part": "explore",
+ "forecasts": 6344,
+ "events": 132,
+ "withdrawn": 63,
+ "first_day_events": 112,
+ "excluded": {
+  "below the completeness level": 21481,
+  "window not over": 308,
+  "window starts before the forecast": 377
+ },
+ "cells": 70305,
+ "models": {
+  "Reasenberg-Jones (1989, 1994) aftershock model (Generic)": 397,
+  "Reasenberg-Jones (1989, 1994) aftershock model (Bayesian Combination)": 5564,
+  "Reasenberg-Jones (1989, 1994) aftershock model (Sequence Specific)": 227,
+  "Epidemic-Type aftershock model (Bayesian Combination)": 156
+ },
+ "H": {
+  "H1": {
+   "cells": 82,
+   "events": 82,
+   "groups": 75,
+   "expected": 22.324,
+   "observed": 11.0,
+   "est": 0.4927,
+   "ci": [
+    0.2428,
+    0.742
+   ],
+   "exact_low": 0.00046927590214913134
+  },
+  "H2": {
+   "cells": 107,
+   "events": 107,
+   "groups": 97,
+   "expected": 9.644,
+   "observed": 6.0,
+   "est": 0.6222,
+   "ci": [
+    0.2161,
+    1.0338
+   ],
+   "exact_low": 0.12044499238631606
+  },
+  "H3": {
+   "events": 83,
+   "expected": 27.026,
+   "observed": 17,
+   "est": 0.629,
+   "ci": [
+    0.3973,
+    0.8728
+   ],
+   "exact_low": 0.003628952831817892
+  },
+  "H4": {
+   "early": {
+    "cells": 602,
+    "events": 84,
+    "groups": 77,
+    "expected": 15.35,
+    "observed": 9.002,
+    "est": 0.5865,
+    "ci": [
+     0.2967,
+     0.9005
+    ]
+   },
+   "late": {
+    "cells": 3021,
+    "events": 84,
+    "groups": 74,
+    "expected": 2.737,
+    "observed": 2.481,
+    "est": 0.9066,
+    "ci": [
+     0.5471,
+     1.314
+    ]
+   },
+   "gap": {
+    "est": -0.3201,
+    "ci": [
+     -0.7726,
+     0.0866
+    ]
+   }
+  },
+  "H5": {
+   "cells": 876,
+   "events": 48,
+   "groups": 47,
+   "expected": 20.579,
+   "observed": 9.029,
+   "est": 0.4387,
+   "ci": [
+    0.2441,
+    0.6393
+   ]
+  },
+  "H6": {
+   "cells": 4381,
+   "events": 102,
+   "inside": {
+    "est": 0.9758,
+    "ci": [
+     0.9567,
+     0.9901
+    ]
+   },
+   "above": {
+    "est": 0.0242,
+    "ci": [
+     0.0099,
+     0.0433
+    ]
+   },
+   "below": {
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "H7": {
+   "cells": 82,
+   "events": 82,
+   "bits": {
+    "est": 1.1676,
+    "ci": [
+     0.6729,
+     1.7683
+    ]
+   },
+   "brier": 0.11826,
+   "brier_rival": 0.30849,
+   "brier_gain": {
+    "est": 0.1902,
+    "ci": [
+     0.1318,
+     0.2514
+    ]
+   }
+  },
+  "H8": {
+   "cells": 4381,
+   "events": 102,
+   "bits": {
+    "est": 0.1004,
+    "ci": [
+     -0.0493,
+     0.2864
+    ]
+   },
+   "brier": 0.06884,
+   "brier_rival": 0.07561,
+   "brier_gain": {
+    "est": 0.0068,
+    "ci": [
+     -0.0177,
+     0.0317
+    ]
+   }
+  },
+  "H9": {
+   "events": 108,
+   "expected": 6.314,
+   "observed": 1,
+   "which": [
+    "ci41460512"
+   ],
+   "est": 0.1584,
+   "ci": [
+    0.0,
+    0.5098
+   ],
+   "exact_low": 0.011142011240868138
+  },
+  "H10": {
+   "live": {
+    "cells": 45,
+    "events": 45,
+    "groups": 45,
+    "expected": 13.506,
+    "observed": 6.0,
+    "est": 0.4443,
+    "ci": [
+     0.152,
+     0.755
+    ]
+   },
+   "withdrawn": {
+    "cells": 37,
+    "events": 37,
+    "groups": 35,
+    "expected": 8.818,
+    "observed": 5.0,
+    "est": 0.567,
+    "ci": [
+     0.1506,
+     0.9989
+    ]
+   },
+   "live5": {
+    "cells": 62,
+    "events": 62,
+    "groups": 59,
+    "expected": 6.632,
+    "observed": 4.0,
+    "est": 0.6031,
+    "ci": [
+     0.1531,
+     1.1364
+    ]
+   },
+   "withdrawn5": {
+    "cells": 45,
+    "events": 45,
+    "groups": 43,
+    "expected": 3.012,
+    "observed": 2.0,
+    "est": 0.664,
+    "ci": [
+     0.0,
+     1.396
+    ]
+   }
+  }
+ },
+ "grid": {
+  "first": {
+   "day 3": {
+    "oe": {
+     "cells": 15,
+     "events": 15,
+     "groups": 14,
+     "expected": 6.27,
+     "observed": 8.0,
+     "est": 1.2758,
+     "ci": [
+      0.5785,
+      2.4548
+     ]
+    },
+    "range": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8667,
+      "ci": [
+       0.6667,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8667,
+      "ci": [
+       0.6667,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     }
+    }
+   },
+   "day 4": {
+    "oe": {
+     "cells": 85,
+     "events": 85,
+     "groups": 78,
+     "expected": 14.659,
+     "observed": 8.0,
+     "est": 0.5458,
+     "ci": [
+      0.2087,
+      0.9119
+     ]
+    },
+    "range": {
+     "cells": 85,
+     "events": 85,
+     "inside": {
+      "est": 0.9882,
+      "ci": [
+       0.9634,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0118,
+      "ci": [
+       0.0,
+       0.0366
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 70,
+     "events": 70,
+     "inside": {
+      "est": 0.9857,
+      "ci": [
+       0.9552,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0143,
+      "ci": [
+       0.0,
+       0.0448
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 5": {
+    "oe": {
+     "cells": 111,
+     "events": 111,
+     "groups": 101,
+     "expected": 5.097,
+     "observed": 3.0,
+     "est": 0.5886,
+     "ci": [
+      0.0,
+      1.1608
+     ]
+    },
+    "range": {
+     "cells": 111,
+     "events": 111,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 67,
+     "events": 67,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 6": {
+    "oe": {
+     "cells": 111,
+     "events": 111,
+     "groups": 101,
+     "expected": 0.731,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 111,
+     "events": 111,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 5,
+     "events": 5,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 7": {
+    "oe": {
+     "cells": 111,
+     "events": 111,
+     "groups": 101,
+     "expected": 0.08,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 111,
+     "events": 111,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": null
+   },
+   "week 3": {
+    "oe": {
+     "cells": 15,
+     "events": 15,
+     "groups": 14,
+     "expected": 7.746,
+     "observed": 9.0,
+     "est": 1.1619,
+     "ci": [
+      0.6862,
+      1.8965
+     ]
+    },
+    "range": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8667,
+      "ci": [
+       0.6667,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8667,
+      "ci": [
+       0.6667,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     }
+    }
+   },
+   "week 4": {
+    "oe": {
+     "cells": 84,
+     "events": 84,
+     "groups": 77,
+     "expected": 19.814,
+     "observed": 11.0,
+     "est": 0.5552,
+     "ci": [
+      0.275,
+      0.8579
+     ]
+    },
+    "range": {
+     "cells": 84,
+     "events": 84,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 75,
+     "events": 75,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 5": {
+    "oe": {
+     "cells": 109,
+     "events": 109,
+     "groups": 99,
+     "expected": 7.702,
+     "observed": 5.0,
+     "est": 0.6492,
+     "ci": [
+      0.1613,
+      1.1258
+     ]
+    },
+    "range": {
+     "cells": 109,
+     "events": 109,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 69,
+     "events": 69,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 6": {
+    "oe": {
+     "cells": 109,
+     "events": 109,
+     "groups": 99,
+     "expected": 1.21,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 109,
+     "events": 109,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 8,
+     "events": 8,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 7": {
+    "oe": {
+     "cells": 109,
+     "events": 109,
+     "groups": 99,
+     "expected": 0.137,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 109,
+     "events": 109,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 1,
+     "events": 1,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 3": {
+    "oe": {
+     "cells": 15,
+     "events": 15,
+     "groups": 14,
+     "expected": 8.475,
+     "observed": 9.0,
+     "est": 1.0619,
+     "ci": [
+      0.6353,
+      1.6864
+     ]
+    },
+    "range": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8,
+      "ci": [
+       0.5714,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.1333,
+      "ci": [
+       0.0,
+       0.3333
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 15,
+     "events": 15,
+     "inside": {
+      "est": 0.8,
+      "ci": [
+       0.5714,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0667,
+      "ci": [
+       0.0,
+       0.2143
+      ]
+     },
+     "below": {
+      "est": 0.1333,
+      "ci": [
+       0.0,
+       0.3333
+      ]
+     }
+    }
+   },
+   "month 4": {
+    "oe": {
+     "cells": 82,
+     "events": 82,
+     "groups": 75,
+     "expected": 22.324,
+     "observed": 11.0,
+     "est": 0.4927,
+     "ci": [
+      0.2428,
+      0.742
+     ]
+    },
+    "range": {
+     "cells": 82,
+     "events": 82,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 75,
+     "events": 75,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 5": {
+    "oe": {
+     "cells": 107,
+     "events": 107,
+     "groups": 97,
+     "expected": 9.644,
+     "observed": 6.0,
+     "est": 0.6222,
+     "ci": [
+      0.2161,
+      1.0338
+     ]
+    },
+    "range": {
+     "cells": 107,
+     "events": 107,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 71,
+     "events": 71,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 6": {
+    "oe": {
+     "cells": 107,
+     "events": 107,
+     "groups": 97,
+     "expected": 1.602,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 107,
+     "events": 107,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 13,
+     "events": 13,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 7": {
+    "oe": {
+     "cells": 107,
+     "events": 107,
+     "groups": 97,
+     "expected": 0.188,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 107,
+     "events": 107,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 1,
+     "events": 1,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "all": {
+   "day 3": {
+    "oe": {
+     "cells": 600,
+     "events": 20,
+     "groups": 19,
+     "expected": 5.401,
+     "observed": 4.03,
+     "est": 0.7461,
+     "ci": [
+      0.3397,
+      1.3475
+     ]
+    },
+    "range": {
+     "cells": 600,
+     "events": 20,
+     "inside": {
+      "est": 0.8856,
+      "ci": [
+       0.7651,
+       0.9789
+      ]
+     },
+     "above": {
+      "est": 0.0413,
+      "ci": [
+       0.0,
+       0.1263
+      ]
+     },
+     "below": {
+      "est": 0.0731,
+      "ci": [
+       0.0,
+       0.1782
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 170,
+     "events": 17,
+     "inside": {
+      "est": 0.8669,
+      "ci": [
+       0.7235,
+       0.9778
+      ]
+     },
+     "above": {
+      "est": 0.0471,
+      "ci": [
+       0.0,
+       0.15
+      ]
+     },
+     "below": {
+      "est": 0.086,
+      "ci": [
+       0.0,
+       0.203
+      ]
+     }
+    }
+   },
+   "day 4": {
+    "oe": {
+     "cells": 4543,
+     "events": 105,
+     "groups": 93,
+     "expected": 5.223,
+     "observed": 4.238,
+     "est": 0.8114,
+     "ci": [
+      0.4055,
+      1.1961
+     ]
+    },
+    "range": {
+     "cells": 4543,
+     "events": 105,
+     "inside": {
+      "est": 0.9973,
+      "ci": [
+       0.9938,
+       0.9996
+      ]
+     },
+     "above": {
+      "est": 0.0027,
+      "ci": [
+       0.0004,
+       0.0062
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 622,
+     "events": 74,
+     "inside": {
+      "est": 0.9964,
+      "ci": [
+       0.9916,
+       0.9996
+      ]
+     },
+     "above": {
+      "est": 0.0036,
+      "ci": [
+       0.0004,
+       0.0084
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 5": {
+    "oe": {
+     "cells": 6203,
+     "events": 132,
+     "groups": 117,
+     "expected": 1.432,
+     "observed": 1.006,
+     "est": 0.7027,
+     "ci": [
+      0.2124,
+      0.9588
+     ]
+    },
+    "range": {
+     "cells": 6203,
+     "events": 132,
+     "inside": {
+      "est": 0.9994,
+      "ci": [
+       0.9987,
+       0.9999
+      ]
+     },
+     "above": {
+      "est": 0.0006,
+      "ci": [
+       0.0001,
+       0.0013
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 356,
+     "events": 70,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 6": {
+    "oe": {
+     "cells": 6203,
+     "events": 132,
+     "groups": 117,
+     "expected": 0.346,
+     "observed": 0.19,
+     "est": 0.5507,
+     "ci": [
+      0.0,
+      0.697
+     ]
+    },
+    "range": {
+     "cells": 6203,
+     "events": 132,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 36,
+     "events": 6,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "day 7": {
+    "oe": {
+     "cells": 6203,
+     "events": 132,
+     "groups": 117,
+     "expected": 0.045,
+     "observed": 0.0,
+     "est": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "range": {
+     "cells": 6203,
+     "events": 132,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 7,
+     "events": 1,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 3": {
+    "oe": {
+     "cells": 598,
+     "events": 20,
+     "groups": 19,
+     "expected": 6.895,
+     "observed": 6.209,
+     "est": 0.9004,
+     "ci": [
+      0.5018,
+      1.3828
+     ]
+    },
+    "range": {
+     "cells": 598,
+     "events": 20,
+     "inside": {
+      "est": 0.857,
+      "ci": [
+       0.74,
+       0.9545
+      ]
+     },
+     "above": {
+      "est": 0.0323,
+      "ci": [
+       0.0018,
+       0.0794
+      ]
+     },
+     "below": {
+      "est": 0.1107,
+      "ci": [
+       0.0105,
+       0.2307
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 276,
+     "events": 17,
+     "inside": {
+      "est": 0.8416,
+      "ci": [
+       0.6998,
+       0.9579
+      ]
+     },
+     "above": {
+      "est": 0.0281,
+      "ci": [
+       0.0,
+       0.0854
+      ]
+     },
+     "below": {
+      "est": 0.1303,
+      "ci": [
+       0.0125,
+       0.2714
+      ]
+     }
+    }
+   },
+   "week 4": {
+    "oe": {
+     "cells": 4510,
+     "events": 104,
+     "groups": 92,
+     "expected": 9.088,
+     "observed": 6.822,
+     "est": 0.7507,
+     "ci": [
+      0.4311,
+      1.0883
+     ]
+    },
+    "range": {
+     "cells": 4510,
+     "events": 104,
+     "inside": {
+      "est": 0.9869,
+      "ci": [
+       0.9736,
+       0.9965
+      ]
+     },
+     "above": {
+      "est": 0.013,
+      "ci": [
+       0.0034,
+       0.0263
+      ]
+     },
+     "below": {
+      "est": 0.0001,
+      "ci": [
+       0.0,
+       0.0004
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 1073,
+     "events": 83,
+     "inside": {
+      "est": 0.994,
+      "ci": [
+       0.9822,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0058,
+      "ci": [
+       0.0,
+       0.0173
+      ]
+     },
+     "below": {
+      "est": 0.0002,
+      "ci": [
+       0.0,
+       0.0006
+      ]
+     }
+    }
+   },
+   "week 5": {
+    "oe": {
+     "cells": 6158,
+     "events": 130,
+     "groups": 115,
+     "expected": 2.709,
+     "observed": 1.924,
+     "est": 0.7105,
+     "ci": [
+      0.1821,
+      1.0828
+     ]
+    },
+    "range": {
+     "cells": 6158,
+     "events": 130,
+     "inside": {
+      "est": 0.9981,
+      "ci": [
+       0.9962,
+       0.9995
+      ]
+     },
+     "above": {
+      "est": 0.0019,
+      "ci": [
+       0.0005,
+       0.0038
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 615,
+     "events": 73,
+     "inside": {
+      "est": 0.9974,
+      "ci": [
+       0.9939,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0026,
+      "ci": [
+       0.0,
+       0.0061
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 6": {
+    "oe": {
+     "cells": 6158,
+     "events": 130,
+     "groups": 115,
+     "expected": 0.703,
+     "observed": 0.492,
+     "est": 0.7002,
+     "ci": [
+      0.0,
+      0.9063
+     ]
+    },
+    "range": {
+     "cells": 6158,
+     "events": 130,
+     "inside": {
+      "est": 0.9999,
+      "ci": [
+       0.9996,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0001,
+      "ci": [
+       0.0,
+       0.0004
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 85,
+     "events": 12,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "week 7": {
+    "oe": {
+     "cells": 6158,
+     "events": 130,
+     "groups": 115,
+     "expected": 0.146,
+     "observed": 0.016,
+     "est": 0.1101,
+     "ci": [
+      0.0,
+      1.6338
+     ]
+    },
+    "range": {
+     "cells": 6158,
+     "events": 130,
+     "inside": {
+      "est": 0.9999,
+      "ci": [
+       0.9996,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0001,
+      "ci": [
+       0.0,
+       0.0004
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 13,
+     "events": 2,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 3": {
+    "oe": {
+     "cells": 581,
+     "events": 20,
+     "groups": 19,
+     "expected": 8.088,
+     "observed": 7.31,
+     "est": 0.9038,
+     "ci": [
+      0.5027,
+      1.3837
+     ]
+    },
+    "range": {
+     "cells": 581,
+     "events": 20,
+     "inside": {
+      "est": 0.8491,
+      "ci": [
+       0.7326,
+       0.9429
+      ]
+     },
+     "above": {
+      "est": 0.0466,
+      "ci": [
+       0.0081,
+       0.0997
+      ]
+     },
+     "below": {
+      "est": 0.1043,
+      "ci": [
+       0.0158,
+       0.2279
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 394,
+     "events": 17,
+     "inside": {
+      "est": 0.8328,
+      "ci": [
+       0.6941,
+       0.9405
+      ]
+     },
+     "above": {
+      "est": 0.0445,
+      "ci": [
+       0.0,
+       0.1013
+      ]
+     },
+     "below": {
+      "est": 0.1227,
+      "ci": [
+       0.0176,
+       0.264
+      ]
+     }
+    }
+   },
+   "month 4": {
+    "oe": {
+     "cells": 4381,
+     "events": 102,
+     "groups": 90,
+     "expected": 12.087,
+     "observed": 10.553,
+     "est": 0.8731,
+     "ci": [
+      0.5992,
+      1.1939
+     ]
+    },
+    "range": {
+     "cells": 4381,
+     "events": 102,
+     "inside": {
+      "est": 0.9758,
+      "ci": [
+       0.9567,
+       0.9901
+      ]
+     },
+     "above": {
+      "est": 0.0242,
+      "ci": [
+       0.0099,
+       0.0433
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 1665,
+     "events": 82,
+     "inside": {
+      "est": 0.9824,
+      "ci": [
+       0.9596,
+       0.9989
+      ]
+     },
+     "above": {
+      "est": 0.0176,
+      "ci": [
+       0.0011,
+       0.0404
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 5": {
+    "oe": {
+     "cells": 5986,
+     "events": 128,
+     "groups": 113,
+     "expected": 4.196,
+     "observed": 3.035,
+     "est": 0.7233,
+     "ci": [
+      0.2633,
+      1.1717
+     ]
+    },
+    "range": {
+     "cells": 5986,
+     "events": 128,
+     "inside": {
+      "est": 0.9901,
+      "ci": [
+       0.9781,
+       0.9984
+      ]
+     },
+     "above": {
+      "est": 0.0099,
+      "ci": [
+       0.0016,
+       0.0219
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 905,
+     "events": 78,
+     "inside": {
+      "est": 0.9933,
+      "ci": [
+       0.9823,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0067,
+      "ci": [
+       0.0,
+       0.0177
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 6": {
+    "oe": {
+     "cells": 5986,
+     "events": 128,
+     "groups": 113,
+     "expected": 1.066,
+     "observed": 0.731,
+     "est": 0.686,
+     "ci": [
+      0.0,
+      0.9136
+     ]
+    },
+    "range": {
+     "cells": 5986,
+     "events": 128,
+     "inside": {
+      "est": 0.9995,
+      "ci": [
+       0.9984,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0005,
+      "ci": [
+       0.0,
+       0.0016
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 160,
+     "events": 15,
+     "inside": {
+      "est": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "month 7": {
+    "oe": {
+     "cells": 5986,
+     "events": 128,
+     "groups": 113,
+     "expected": 0.274,
+     "observed": 0.16,
+     "est": 0.5837,
+     "ci": [
+      0.0,
+      3.3163
+     ]
+    },
+    "range": {
+     "cells": 5986,
+     "events": 128,
+     "inside": {
+      "est": 0.9991,
+      "ci": [
+       0.9977,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0009,
+      "ci": [
+       0.0,
+       0.0023
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "range_open": {
+     "cells": 23,
+     "events": 2,
+     "inside": {
+      "est": 0.9667,
+      "ci": [
+       0.9333,
+       1.0
+      ]
+     },
+     "above": {
+      "est": 0.0333,
+      "ci": [
+       0.0,
+       0.0667
+      ]
+     },
+     "below": {
+      "est": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "reliability": {
+  "first": [
+   {
+    "from": 0,
+    "to": 0.001,
+    "cells": 7,
+    "events": 5,
+    "forecast": 0.00077,
+    "happened": 0.0
+   },
+   {
+    "from": 0.001,
+    "to": 0.01,
+    "cells": 86,
+    "events": 37,
+    "forecast": 0.00497,
+    "happened": 0.0
+   },
+   {
+    "from": 0.01,
+    "to": 0.03,
+    "cells": 66,
+    "events": 37,
+    "forecast": 0.0179,
+    "happened": 0.01449
+   },
+   {
+    "from": 0.03,
+    "to": 0.1,
+    "cells": 204,
+    "events": 90,
+    "forecast": 0.06071,
+    "happened": 0.01152
+   },
+   {
+    "from": 0.1,
+    "to": 0.3,
+    "cells": 121,
+    "events": 68,
+    "forecast": 0.17873,
+    "happened": 0.08451
+   },
+   {
+    "from": 0.3,
+    "to": 0.6,
+    "cells": 78,
+    "events": 42,
+    "forecast": 0.39404,
+    "happened": 0.23602
+   },
+   {
+    "from": 0.6,
+    "to": 0.9,
+    "cells": 13,
+    "events": 6,
+    "forecast": 0.736,
+    "happened": 0.6875
+   },
+   {
+    "from": 0.9,
+    "to": 1,
+    "cells": 3,
+    "events": 3,
+    "forecast": 0.92617,
+    "happened": 0.66667
+   }
+  ],
+  "all": [
+   {
+    "from": 0,
+    "to": 0.001,
+    "cells": 14979,
+    "events": 112,
+    "forecast": 0.00025,
+    "happened": 0.00131
+   },
+   {
+    "from": 0.001,
+    "to": 0.01,
+    "cells": 8897,
+    "events": 123,
+    "forecast": 0.00397,
+    "happened": 0.00577
+   },
+   {
+    "from": 0.01,
+    "to": 0.03,
+    "cells": 3137,
+    "events": 116,
+    "forecast": 0.01794,
+    "happened": 0.02166
+   },
+   {
+    "from": 0.03,
+    "to": 0.1,
+    "cells": 2649,
+    "events": 107,
+    "forecast": 0.05707,
+    "happened": 0.03065
+   },
+   {
+    "from": 0.1,
+    "to": 0.3,
+    "cells": 1243,
+    "events": 77,
+    "forecast": 0.16776,
+    "happened": 0.10513
+   },
+   {
+    "from": 0.3,
+    "to": 0.6,
+    "cells": 514,
+    "events": 48,
+    "forecast": 0.40996,
+    "happened": 0.23297
+   },
+   {
+    "from": 0.6,
+    "to": 0.9,
+    "cells": 145,
+    "events": 13,
+    "forecast": 0.74734,
+    "happened": 0.47527
+   },
+   {
+    "from": 0.9,
+    "to": 1,
+    "cells": 217,
+    "events": 6,
+    "forecast": 0.97828,
+    "happened": 0.92797
+   }
+  ]
+ },
+ "age": {
+  "4": [
+   {
+    "from": 0,
+    "to": 0.041666666666666664,
+    "cells": 222,
+    "events": 79,
+    "groups": 72,
+    "expected": 17.992,
+    "observed": 9.333,
+    "est": 0.5187,
+    "ci": [
+     0.2412,
+     0.833
+    ]
+   },
+   {
+    "from": 0.041666666666666664,
+    "to": 0.25,
+    "cells": 178,
+    "events": 76,
+    "groups": 71,
+    "expected": 13.804,
+    "observed": 8.833,
+    "est": 0.6399,
+    "ci": [
+     0.3155,
+     0.9953
+    ]
+   },
+   {
+    "from": 0.25,
+    "to": 1,
+    "cells": 201,
+    "events": 72,
+    "groups": 67,
+    "expected": 7.814,
+    "observed": 5.667,
+    "est": 0.7252,
+    "ci": [
+     0.269,
+     1.2791
+    ]
+   },
+   {
+    "from": 1,
+    "to": 3,
+    "cells": 139,
+    "events": 69,
+    "groups": 64,
+    "expected": 8.357,
+    "observed": 6.5,
+    "est": 0.7778,
+    "ci": [
+     0.3945,
+     1.1202
+    ]
+   },
+   {
+    "from": 3,
+    "to": 7,
+    "cells": 272,
+    "events": 70,
+    "groups": 65,
+    "expected": 6.624,
+    "observed": 3.5,
+    "est": 0.5284,
+    "ci": [
+     0.118,
+     0.748
+    ]
+   },
+   {
+    "from": 7,
+    "to": 14,
+    "cells": 476,
+    "events": 72,
+    "groups": 67,
+    "expected": 5.428,
+    "observed": 4.714,
+    "est": 0.8684,
+    "ci": [
+     0.3925,
+     1.2569
+    ]
+   },
+   {
+    "from": 14,
+    "to": 30,
+    "cells": 387,
+    "events": 73,
+    "groups": 67,
+    "expected": 3.976,
+    "observed": 3.3,
+    "est": 0.83,
+    "ci": [
+     0.334,
+     1.0976
+    ]
+   },
+   {
+    "from": 30,
+    "to": 90,
+    "cells": 487,
+    "events": 67,
+    "groups": 60,
+    "expected": 2.567,
+    "observed": 3.033,
+    "est": 1.1815,
+    "ci": [
+     0.7674,
+     3.1055
+    ]
+   },
+   {
+    "from": 90,
+    "to": 400,
+    "cells": 2147,
+    "events": 65,
+    "groups": 60,
+    "expected": 1.79,
+    "observed": 2.049,
+    "est": 1.145,
+    "ci": [
+     0.9803,
+     3.1211
+    ]
+   }
+  ],
+  "5": [
+   {
+    "from": 0,
+    "to": 0.041666666666666664,
+    "cells": 288,
+    "events": 102,
+    "groups": 92,
+    "expected": 6.396,
+    "observed": 4.0,
+    "est": 0.6254,
+    "ci": [
+     0.1544,
+     1.1974
+    ]
+   },
+   {
+    "from": 0.041666666666666664,
+    "to": 0.25,
+    "cells": 241,
+    "events": 101,
+    "groups": 93,
+    "expected": 5.124,
+    "observed": 5.333,
+    "est": 1.0409,
+    "ci": [
+     0.3631,
+     1.7764
+    ]
+   },
+   {
+    "from": 0.25,
+    "to": 1,
+    "cells": 279,
+    "events": 97,
+    "groups": 89,
+    "expected": 3.152,
+    "observed": 4.167,
+    "est": 1.3219,
+    "ci": [
+     0.3993,
+     2.4937
+    ]
+   },
+   {
+    "from": 1,
+    "to": 3,
+    "cells": 194,
+    "events": 95,
+    "groups": 87,
+    "expected": 3.911,
+    "observed": 2.5,
+    "est": 0.6393,
+    "ci": [
+     0.0,
+     1.3735
+    ]
+   },
+   {
+    "from": 3,
+    "to": 7,
+    "cells": 378,
+    "events": 96,
+    "groups": 88,
+    "expected": 2.763,
+    "observed": 1.75,
+    "est": 0.6334,
+    "ci": [
+     0.0,
+     1.1657
+    ]
+   },
+   {
+    "from": 7,
+    "to": 14,
+    "cells": 655,
+    "events": 98,
+    "groups": 89,
+    "expected": 2.059,
+    "observed": 2.0,
+    "est": 0.9711,
+    "ci": [
+     0.0,
+     2.0231
+    ]
+   },
+   {
+    "from": 14,
+    "to": 30,
+    "cells": 536,
+    "events": 101,
+    "groups": 91,
+    "expected": 1.676,
+    "observed": 2.4,
+    "est": 1.432,
+    "ci": [
+     0.0,
+     3.0153
+    ]
+   },
+   {
+    "from": 30,
+    "to": 90,
+    "cells": 677,
+    "events": 91,
+    "groups": 82,
+    "expected": 1.311,
+    "observed": 1.292,
+    "est": 0.9851,
+    "ci": [
+     0.0,
+     2.0725
+    ]
+   },
+   {
+    "from": 90,
+    "to": 400,
+    "cells": 2909,
+    "events": 88,
+    "groups": 81,
+    "expected": 0.765,
+    "observed": 1.077,
+    "est": 1.4078,
+    "ci": [
+     0.0,
+     1.5212
+    ]
+   }
+  ]
+ },
+ "wider": {
+  "4": {
+   "0": {
+    "events": 83,
+    "expected": 23.322,
+    "observed": 12,
+    "est": 0.5145,
+    "ci": [
+     0.2799,
+     0.7629
+    ],
+    "exact_low": 0.0004711363672445558
+   },
+   "5": {
+    "events": 83,
+    "expected": 24.177,
+    "observed": 13,
+    "est": 0.5377,
+    "ci": [
+     0.3053,
+     0.7814
+    ],
+    "exact_low": 0.0007023386559588239
+   },
+   "10": {
+    "events": 83,
+    "expected": 25.081,
+    "observed": 16,
+    "est": 0.6379,
+    "ci": [
+     0.3876,
+     0.901
+    ],
+    "exact_low": 0.006502980276013963
+   },
+   "20": {
+    "events": 83,
+    "expected": 27.026,
+    "observed": 17,
+    "est": 0.629,
+    "ci": [
+     0.3973,
+     0.8728
+    ],
+    "exact_low": 0.003628952831817892
+   },
+   "30": {
+    "events": 83,
+    "expected": 29.297,
+    "observed": 20,
+    "est": 0.6827,
+    "ci": [
+     0.4494,
+     0.9191
+    ],
+    "exact_low": 0.008195795606869526
+   },
+   "50": {
+    "events": 83,
+    "expected": 34.142,
+    "observed": 31,
+    "est": 0.908,
+    "ci": [
+     0.6845,
+     1.1304
+    ],
+    "exact_low": 0.24727602997661685
+   }
+  },
+  "5": {
+   "0": {
+    "events": 108,
+    "expected": 10.453,
+    "observed": 6,
+    "est": 0.574,
+    "ci": [
+     0.1966,
+     1.0011
+    ],
+    "exact_low": 0.06808737649202964
+   },
+   "5": {
+    "events": 108,
+    "expected": 10.771,
+    "observed": 7,
+    "est": 0.6499,
+    "ci": [
+     0.2405,
+     1.0922
+    ],
+    "exact_low": 0.11707126580019662
+   },
+   "10": {
+    "events": 108,
+    "expected": 11.132,
+    "observed": 10,
+    "est": 0.8983,
+    "ci": [
+     0.4508,
+     1.3775
+    ],
+    "exact_low": 0.42592792472128527
+   },
+   "20": {
+    "events": 108,
+    "expected": 11.953,
+    "observed": 11,
+    "est": 0.9202,
+    "ci": [
+     0.4848,
+     1.374
+    ],
+    "exact_low": 0.45243795927903874
+   },
+   "30": {
+    "events": 108,
+    "expected": 13.018,
+    "observed": 15,
+    "est": 1.1522,
+    "ci": [
+     0.7089,
+     1.6627
+    ],
+    "exact_low": 0.7944008726292036
+   },
+   "50": {
+    "events": 108,
+    "expected": 15.381,
+    "observed": 16,
+    "est": 1.0402,
+    "ci": [
+     0.6457,
+     1.4849
+    ],
+    "exact_low": 0.6420279370905368
+   }
+  }
+ },
+ "magnitude_shift": {
+  "4": {
+   "0": {
+    "events": 83,
+    "expected": 23.322,
+    "observed": 12,
+    "est": 0.5145,
+    "ci": [
+     0.2799,
+     0.7629
+    ],
+    "exact_low": 0.0004711363672445558
+   },
+   "0.1": {
+    "events": 83,
+    "expected": 23.322,
+    "observed": 15,
+    "est": 0.6432,
+    "ci": [
+     0.379,
+     0.9143
+    ],
+    "exact_low": 0.009754086490637194
+   },
+   "0.2": {
+    "events": 83,
+    "expected": 23.322,
+    "observed": 16,
+    "est": 0.686,
+    "ci": [
+     0.4186,
+     0.9719
+    ],
+    "exact_low": 0.021564566832269365
+   },
+   "0.3": {
+    "events": 83,
+    "expected": 23.322,
+    "observed": 19,
+    "est": 0.8147,
+    "ci": [
+     0.5334,
+     1.12
+    ],
+    "exact_low": 0.1339527238532579
+   }
+  },
+  "5": {
+   "0": {
+    "events": 108,
+    "expected": 10.453,
+    "observed": 6,
+    "est": 0.574,
+    "ci": [
+     0.1966,
+     1.0011
+    ],
+    "exact_low": 0.06808737649202964
+   },
+   "0.1": {
+    "events": 108,
+    "expected": 10.453,
+    "observed": 8,
+    "est": 0.7653,
+    "ci": [
+     0.3354,
+     1.2187
+    ],
+    "exact_low": 0.24490626140226784
+   },
+   "0.2": {
+    "events": 108,
+    "expected": 10.453,
+    "observed": 9,
+    "est": 0.861,
+    "ci": [
+     0.4194,
+     1.3662
+    ],
+    "exact_low": 0.3776277292748371
+   },
+   "0.3": {
+    "events": 108,
+    "expected": 10.453,
+    "observed": 12,
+    "est": 1.148,
+    "ci": [
+     0.6536,
+     1.6422
+    ],
+    "exact_low": 0.7768821699224252
+   }
+  }
+ },
+ "larger": {
+  "day": {
+   "events": 112,
+   "expected": 2.994,
+   "observed": 1,
+   "which": [
+    "ci41460512"
+   ],
+   "est": 0.334,
+   "ci": [
+    0.0,
+    1.0434
+   ],
+   "exact_low": 0.19512315866428598
+  },
+  "week": {
+   "events": 110,
+   "expected": 4.859,
+   "observed": 1,
+   "which": [
+    "ci41460512"
+   ],
+   "est": 0.2058,
+   "ci": [
+    0.0,
+    0.6509
+   ],
+   "exact_low": 0.04160041781046795
+  },
+  "month": {
+   "events": 108,
+   "expected": 6.314,
+   "observed": 1,
+   "which": [
+    "ci41460512"
+   ],
+   "est": 0.1584,
+   "ci": [
+    0.0,
+    0.5098
+   ],
+   "exact_low": 0.011142011240868138
+  }
+ },
+ "rivals": {
+  "first day 4": {
+   "bg": {
+    "cells": 85,
+    "events": 85,
+    "bits": {
+     "est": 0.5969,
+     "ci": [
+      0.0309,
+      1.2465
+     ]
+    },
+    "brier": 0.09332,
+    "brier_rival": 0.09396,
+    "brier_gain": {
+     "est": 0.0006,
+     "ci": [
+      -0.0388,
+      0.0419
+     ]
+    }
+   },
+   "rule": {
+    "cells": 85,
+    "events": 85,
+    "bits": {
+     "est": 0.9024,
+     "ci": [
+      0.5194,
+      1.3908
+     ]
+    },
+    "brier": 0.09332,
+    "brier_rival": 0.23614,
+    "brier_gain": {
+     "est": 0.1428,
+     "ci": [
+      0.0914,
+      0.1995
+     ]
+    }
+   }
+  },
+  "first day 5": {
+   "bg": {
+    "cells": 111,
+    "events": 111,
+    "bits": {
+     "est": 0.284,
+     "ci": [
+      -0.0583,
+      0.7354
+     ]
+    },
+    "brier": 0.01699,
+    "brier_rival": 0.02702,
+    "brier_gain": {
+     "est": 0.01,
+     "ci": [
+      -0.0035,
+      0.0308
+     ]
+    }
+   },
+   "rule": {
+    "cells": 111,
+    "events": 111,
+    "bits": {
+     "est": 0.0708,
+     "ci": [
+      0.0235,
+      0.116
+     ]
+    },
+    "brier": 0.01699,
+    "brier_rival": 0.02833,
+    "brier_gain": {
+     "est": 0.0113,
+     "ci": [
+      -0.0014,
+      0.0241
+     ]
+    }
+   }
+  },
+  "first week 4": {
+   "bg": {
+    "cells": 84,
+    "events": 84,
+    "bits": {
+     "est": 0.5405,
+     "ci": [
+      0.0235,
+      1.1165
+     ]
+    },
+    "brier": 0.11235,
+    "brier_rival": 0.12959,
+    "brier_gain": {
+     "est": 0.0172,
+     "ci": [
+      -0.0387,
+      0.077
+     ]
+    }
+   },
+   "rule": {
+    "cells": 84,
+    "events": 84,
+    "bits": {
+     "est": 0.9388,
+     "ci": [
+      0.5259,
+      1.4136
+     ]
+    },
+    "brier": 0.11235,
+    "brier_rival": 0.27876,
+    "brier_gain": {
+     "est": 0.1664,
+     "ci": [
+      0.1052,
+      0.2267
+     ]
+    }
+   }
+  },
+  "first week 5": {
+   "bg": {
+    "cells": 109,
+    "events": 109,
+    "bits": {
+     "est": 0.3617,
+     "ci": [
+      0.004,
+      0.7934
+     ]
+    },
+    "brier": 0.02793,
+    "brier_rival": 0.04581,
+    "brier_gain": {
+     "est": 0.0179,
+     "ci": [
+      -0.002,
+      0.0452
+     ]
+    }
+   },
+   "rule": {
+    "cells": 109,
+    "events": 109,
+    "bits": {
+     "est": 0.2807,
+     "ci": [
+      0.0105,
+      0.7567
+     ]
+    },
+    "brier": 0.02793,
+    "brier_rival": 0.04864,
+    "brier_gain": {
+     "est": 0.0207,
+     "ci": [
+      -0.0041,
+      0.0489
+     ]
+    }
+   }
+  },
+  "first month 4": {
+   "bg": {
+    "cells": 82,
+    "events": 82,
+    "bits": {
+     "est": 0.2587,
+     "ci": [
+      -0.1474,
+      0.7191
+     ]
+    },
+    "brier": 0.11826,
+    "brier_rival": 0.12747,
+    "brier_gain": {
+     "est": 0.0092,
+     "ci": [
+      -0.0548,
+      0.075
+     ]
+    }
+   },
+   "rule": {
+    "cells": 82,
+    "events": 82,
+    "bits": {
+     "est": 1.1676,
+     "ci": [
+      0.6729,
+      1.7683
+     ]
+    },
+    "brier": 0.11826,
+    "brier_rival": 0.30849,
+    "brier_gain": {
+     "est": 0.1902,
+     "ci": [
+      0.1318,
+      0.2514
+     ]
+    }
+   }
+  },
+  "first month 5": {
+   "bg": {
+    "cells": 107,
+    "events": 107,
+    "bits": {
+     "est": 0.3429,
+     "ci": [
+      0.0128,
+      0.7422
+     ]
+    },
+    "brier": 0.03427,
+    "brier_rival": 0.05584,
+    "brier_gain": {
+     "est": 0.0216,
+     "ci": [
+      -0.0028,
+      0.0517
+     ]
+    }
+   },
+   "rule": {
+    "cells": 107,
+    "events": 107,
+    "bits": {
+     "est": 0.0816,
+     "ci": [
+      -0.0051,
+      0.1647
+     ]
+    },
+    "brier": 0.03427,
+    "brier_rival": 0.05046,
+    "brier_gain": {
+     "est": 0.0162,
+     "ci": [
+      -0.0079,
+      0.04
+     ]
+    }
+   }
+  },
+  "all day 4": {
+   "bg": {
+    "cells": 4543,
+    "events": 105,
+    "bits": {
+     "est": 0.2138,
+     "ci": [
+      0.0309,
+      0.4661
+     ]
+    },
+    "brier": 0.02729,
+    "brier_rival": 0.0369,
+    "brier_gain": {
+     "est": 0.0096,
+     "ci": [
+      -0.0034,
+      0.0259
+     ]
+    }
+   },
+   "rule": {
+    "cells": 4543,
+    "events": 105,
+    "bits": {
+     "est": 0.2,
+     "ci": [
+      0.0819,
+      0.3577
+     ]
+    },
+    "brier": 0.02729,
+    "brier_rival": 0.05341,
+    "brier_gain": {
+     "est": 0.0261,
+     "ci": [
+      0.0111,
+      0.0437
+     ]
+    }
+   }
+  },
+  "all day 5": {
+   "bg": {
+    "cells": 6203,
+    "events": 132,
+    "bits": {
+     "est": 0.0435,
+     "ci": [
+      0.0022,
+      0.0991
+     ]
+    },
+    "brier": 0.0034,
+    "brier_rival": 0.00743,
+    "brier_gain": {
+     "est": 0.004,
+     "ci": [
+      -0.0002,
+      0.0116
+     ]
+    }
+   },
+   "rule": {
+    "cells": 6203,
+    "events": 132,
+    "bits": {
+     "est": 0.0231,
+     "ci": [
+      0.007,
+      0.0492
+     ]
+    },
+    "brier": 0.0034,
+    "brier_rival": 0.00822,
+    "brier_gain": {
+     "est": 0.0048,
+     "ci": [
+      0.0006,
+      0.0117
+     ]
+    }
+   }
+  },
+  "all week 4": {
+   "bg": {
+    "cells": 4510,
+    "events": 104,
+    "bits": {
+     "est": 0.1664,
+     "ci": [
+      0.0027,
+      0.3853
+     ]
+    },
+    "brier": 0.04536,
+    "brier_rival": 0.05252,
+    "brier_gain": {
+     "est": 0.0072,
+     "ci": [
+      -0.0106,
+      0.0268
+     ]
+    }
+   },
+   "rule": {
+    "cells": 4510,
+    "events": 104,
+    "bits": {
+     "est": 0.2674,
+     "ci": [
+      0.0915,
+      0.4829
+     ]
+    },
+    "brier": 0.04536,
+    "brier_rival": 0.08054,
+    "brier_gain": {
+     "est": 0.0352,
+     "ci": [
+      0.0168,
+      0.0554
+     ]
+    }
+   }
+  },
+  "all week 5": {
+   "bg": {
+    "cells": 6158,
+    "events": 130,
+    "bits": {
+     "est": 0.0486,
+     "ci": [
+      -0.0013,
+      0.1169
+     ]
+    },
+    "brier": 0.00688,
+    "brier_rival": 0.01279,
+    "brier_gain": {
+     "est": 0.0059,
+     "ci": [
+      -0.0008,
+      0.0176
+     ]
+    }
+   },
+   "rule": {
+    "cells": 6158,
+    "events": 130,
+    "bits": {
+     "est": 0.0665,
+     "ci": [
+      0.0129,
+      0.1586
+     ]
+    },
+    "brier": 0.00688,
+    "brier_rival": 0.01727,
+    "brier_gain": {
+     "est": 0.0104,
+     "ci": [
+      0.0007,
+      0.0264
+     ]
+    }
+   }
+  },
+  "all month 4": {
+   "bg": {
+    "cells": 4381,
+    "events": 102,
+    "bits": {
+     "est": 0.1004,
+     "ci": [
+      -0.0493,
+      0.2864
+     ]
+    },
+    "brier": 0.06884,
+    "brier_rival": 0.07561,
+    "brier_gain": {
+     "est": 0.0068,
+     "ci": [
+      -0.0177,
+      0.0317
+     ]
+    }
+   },
+   "rule": {
+    "cells": 4381,
+    "events": 102,
+    "bits": {
+     "est": 0.2505,
+     "ci": [
+      0.0619,
+      0.4769
+     ]
+    },
+    "brier": 0.06884,
+    "brier_rival": 0.11263,
+    "brier_gain": {
+     "est": 0.0438,
+     "ci": [
+      0.0179,
+      0.0685
+     ]
+    }
+   }
+  },
+  "all month 5": {
+   "bg": {
+    "cells": 5986,
+    "events": 128,
+    "bits": {
+     "est": 0.0472,
+     "ci": [
+      -0.0084,
+      0.1168
+     ]
+    },
+    "brier": 0.01327,
+    "brier_rival": 0.01791,
+    "brier_gain": {
+     "est": 0.0046,
+     "ci": [
+      -0.0024,
+      0.0134
+     ]
+    }
+   },
+   "rule": {
+    "cells": 5986,
+    "events": 128,
+    "bits": {
+     "est": 0.0958,
+     "ci": [
+      -0.0013,
+      0.2657
+     ]
+    },
+    "brier": 0.01327,
+    "brier_rival": 0.02617,
+    "brier_gain": {
+     "est": 0.0129,
+     "ci": [
+      0.0017,
+      0.0299
+     ]
+    }
+   }
+  }
+ },
+ "model": {
+  "(Generic)": {
+   "4": {
+    "cells": 297,
+    "events": 81,
+    "groups": 74,
+    "expected": 17.729,
+    "observed": 9.25,
+    "est": 0.5217,
+    "ci": [
+     0.2426,
+     0.8276
+    ]
+   },
+   "5": {
+    "cells": 389,
+    "events": 106,
+    "groups": 96,
+    "expected": 7.018,
+    "observed": 5.0,
+    "est": 0.7124,
+    "ci": [
+     0.1827,
+     1.2103
+    ]
+   }
+  },
+  "(Bayesian Combination)": {
+   "4": {
+    "cells": 4059,
+    "events": 98,
+    "groups": 87,
+    "expected": 8.828,
+    "observed": 7.372,
+    "est": 0.8351,
+    "ci": [
+     0.497,
+     1.2088
+    ]
+   },
+   "5": {
+    "cells": 5546,
+    "events": 124,
+    "groups": 110,
+    "expected": 3.123,
+    "observed": 3.024,
+    "est": 0.9684,
+    "ci": [
+     0.4361,
+     1.4463
+    ]
+   }
+  },
+  "(Sequence Specific)": {
+   "4": {
+    "cells": 154,
+    "events": 4,
+    "groups": 4,
+    "expected": 0.561,
+    "observed": 0.345,
+    "est": 0.6155,
+    "ci": [
+     0.0,
+     0.802
+    ]
+   },
+   "5": {
+    "cells": 223,
+    "events": 5,
+    "groups": 5,
+    "expected": 0.115,
+    "observed": 0.047,
+    "est": 0.4075,
+    "ci": [
+     0.0,
+     0.5844
+    ]
+   }
+  },
+  "Epidemic": {
+   "4": {
+    "cells": 28,
+    "events": 3,
+    "groups": 3,
+    "expected": 2.258,
+    "observed": 1.8,
+    "est": 0.7972,
+    "ci": [
+     0.0,
+     1.0284
+    ]
+   },
+   "5": {
+    "cells": 28,
+    "events": 3,
+    "groups": 3,
+    "expected": 1.119,
+    "observed": 0.952,
+    "est": 0.8512,
+    "ci": [
+     0.0,
+     1.1869
+    ]
+   }
+  }
+ },
+ "place": {
+  "Alaska": {
+   "4": {
+    "cells": 31,
+    "events": 31,
+    "groups": 30,
+    "expected": 14.346,
+    "observed": 7.0,
+    "est": 0.488,
+    "ci": [
+     0.2049,
+     0.7966
+    ]
+   },
+   "5": {
+    "cells": 32,
+    "events": 32,
+    "groups": 31,
+    "expected": 5.049,
+    "observed": 5.0,
+    "est": 0.9904,
+    "ci": [
+     0.2808,
+     1.5376
+    ]
+   }
+  },
+  "Marianas": {
+   "4": null,
+   "5": {
+    "cells": 24,
+    "events": 24,
+    "groups": 21,
+    "expected": 2.964,
+    "observed": 0.0,
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Pacific coast offshore": {
+   "4": {
+    "cells": 18,
+    "events": 18,
+    "groups": 16,
+    "expected": 2.084,
+    "observed": 2.0,
+    "est": 0.9595,
+    "ci": [
+     0.0,
+     2.6751
+    ]
+   },
+   "5": {
+    "cells": 18,
+    "events": 18,
+    "groups": 16,
+    "expected": 0.418,
+    "observed": 1.0,
+    "est": 2.3909,
+    "ci": [
+     0.0,
+     6.7521
+    ]
+   }
+  },
+  "Lower 48": {
+   "4": {
+    "cells": 31,
+    "events": 31,
+    "groups": 27,
+    "expected": 4.683,
+    "observed": 2.0,
+    "est": 0.4271,
+    "ci": [
+     0.0,
+     0.9045
+    ]
+   },
+   "5": {
+    "cells": 31,
+    "events": 31,
+    "groups": 27,
+    "expected": 0.833,
+    "observed": 0.0,
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Other": {
+   "4": {
+    "cells": 2,
+    "events": 2,
+    "groups": 2,
+    "expected": 1.211,
+    "observed": 0.0,
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "5": {
+    "cells": 2,
+    "events": 2,
+    "groups": 2,
+    "expected": 0.38,
+    "observed": 0.0,
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "size": {
+  "below 5": {
+   "4": {
+    "cells": 46,
+    "events": 46,
+    "groups": 42,
+    "expected": 6.044,
+    "observed": 3.0,
+    "est": 0.4964,
+    "ci": [
+     0.0,
+     1.0454
+    ]
+   },
+   "5": {
+    "cells": 49,
+    "events": 49,
+    "groups": 45,
+    "expected": 1.275,
+    "observed": 0.0,
+    "est": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "5 to 5.9": {
+   "4": {
+    "cells": 31,
+    "events": 31,
+    "groups": 31,
+    "expected": 12.209,
+    "observed": 5.0,
+    "est": 0.4095,
+    "ci": [
+     0.0868,
+     0.7449
+    ]
+   },
+   "5": {
+    "cells": 52,
+    "events": 52,
+    "groups": 49,
+    "expected": 5.961,
+    "observed": 2.0,
+    "est": 0.3355,
+    "ci": [
+     0.0,
+     0.8736
+    ]
+   }
+  },
+  "6 and up": {
+   "4": {
+    "cells": 5,
+    "events": 5,
+    "groups": 5,
+    "expected": 4.071,
+    "observed": 3.0,
+    "est": 0.7368,
+    "ci": [
+     0.2425,
+     1.128
+    ]
+   },
+   "5": {
+    "cells": 6,
+    "events": 6,
+    "groups": 6,
+    "expected": 2.407,
+    "observed": 4.0,
+    "est": 1.6616,
+    "ci": [
+     0.8846,
+     2.5198
+    ]
+   }
+  }
+ },
+ "radius_km": [
+  10.0,
+  10.0,
+  10.0,
+  10.0,
+  499.9
+ ]
+}
