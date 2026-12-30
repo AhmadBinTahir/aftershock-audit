@@ -11,9 +11,9 @@ def test_formula_matches_numerical_integral():
 
 def test_background_scaling(tmp_path):
     f = tmp_path / "h.csv"
-    f.write_text("time,latitude,longitude,mag,type\n" + "2010-01-01T00:00:00Z,0,0.1,4.1,earthquake\n" * 20 + "2010-01-01T00:00:00Z,0,3,6,earthquake\n2010-01-01T00:00:00Z,0,0,5,explosion\n")
+    f.write_text("time,latitude,longitude,mag,type\n" + "2010-01-01T00:00:00Z,0,0.1,4.1,earthquake\n" * 20 + "2024-05-01T00:00:00Z,0,0,5,earthquake\n2010-01-01T00:00:00Z,0,3,6,earthquake\n2010-01-01T00:00:00Z,0,0,5,explosion\n")
     r = past(f, 0, 0, 50, 4.0)
-    assert abs(r - 20.5 / 20) < 1e-9 and abs(background(r, 4, 5, 365.25) - r / 10) < 1e-9
+    assert abs(r - 20.5 / 18.75) < 1e-9 and abs(background(r, 4, 5, 365.25) - r / 10) < 1e-9
 
 
 def test_true_probabilities_beat_wrong_ones():

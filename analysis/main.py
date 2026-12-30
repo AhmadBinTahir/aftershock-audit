@@ -1,5 +1,5 @@
 """The locked analysis. usage: main.py {explore|test|all} OUT_JSON   (reads data/)"""
-import gzip, json, math, sys
+import functools, gzip, json, math, sys
 from collections import Counter
 
 import numpy as np
@@ -12,11 +12,16 @@ from score import Catalogue
 DAY = 864e5
 
 
+@functools.lru_cache(maxsize=12)
+def draws(n, B, seed):
+    return np.random.default_rng(seed).multinomial(n, np.full(n, 1 / n), B).astype(np.float32)
+
+
 def ratio_boot(num, den, w, groups, B=4000, seed=1, level=95):
     """sum(w num)/sum(w den), interval from resampling whole groups."""
     names = {g: i for i, g in enumerate(sorted(set(groups)))}; ix = np.array([names[g] for g in groups]); n = len(names)
     a, b = np.bincount(ix, np.asarray(w) * num, n), np.bincount(ix, np.asarray(w) * den, n)
-    k = np.random.default_rng(seed).multinomial(n, np.full(n, 1 / n), B)
+    k = draws(n, B, seed)
     with np.errstate(all="ignore"):
         x = (k @ a) / (k @ b)
     x = x[np.isfinite(x)]; t = (100 - level) / 2
@@ -71,7 +76,7 @@ def gap(A, B_, B=4000):
     names = {g: i for i, g in enumerate(sorted({c["group"] for c in A + B_}))}; n = len(names); S = []
     for C in (A, B_):
         p, y, w, g = arrays(C); ix = [names[x] for x in g]; S += [np.bincount(ix, w * y, n), np.bincount(ix, w * p, n)]
-    k = np.random.default_rng(1).multinomial(n, np.full(n, 1 / n), B)
+    k = draws(n, B, 1)
     with np.errstate(all="ignore"):
         x = (k @ S[0]) / (k @ S[1]) - (k @ S[2]) / (k @ S[3])
     x = x[np.isfinite(x)]

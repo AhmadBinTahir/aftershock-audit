@@ -40,7 +40,7 @@ def test_overlapping_sequences_share_a_group():
 
 def test_honest_forecasts_score_as_honest_and_biased_ones_do_not():
     rng = np.random.default_rng(4)
-    F, Q = [], []
+    F, Q = [], [(T0 - 9, 80, 0, 3.5, "earlier"), (T0 + DAY, 80, 0, 3.5, "later")]
     for i in range(800):
         lam = float(rng.choice([.01, .5, 3.])); lat, lon = (i // 40) * 4 - 40., (i % 40) * 4 - 80.
         sim = np.sort(rng.poisson(lam, 20000)); lo, hi = np.quantile(sim, [.025, .975])
@@ -60,3 +60,10 @@ def test_one_weight_per_event_and_stable_split():
     C = [dict(event="a", group="a", p=.5, count=1)] * 99 + [dict(event="b", group="b", p=.5, count=0)]
     assert ratio(C, 10)["observed"] == 1 and ratio(C, 10)["expected"] == 1
     assert .27 < np.mean([part(f"ev{i}") == "explore" for i in range(4000)]) < .33
+
+
+def test_missing_outcomes_stop_the_run():
+    import pytest
+    late = Catalogue([(T0 + 5 * DAY, 0, 0, 4, "a"), (T0 + 9 * DAY, 0, 0, 4, "b")])
+    with pytest.raises(SystemExit):
+        cells([fc("x", T0, [[3.0, .5, 0, 3, 1, []]])], late, set(), Counter())

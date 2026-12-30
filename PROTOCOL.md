@@ -48,3 +48,16 @@ SHA-256 of `aftershock-audit:` plus the event id, modulo 10. Values 0 to 2 are t
 - Results: `results/explore.json`.
 
 The test part is scored once with `analysis/main.py` as committed here. Any later analysis is labelled as such.
+
+---
+
+# Correction 1, 30 December 2026, written before the corrected scores were seen
+
+**An error made both the exploration scores and the first test run invalid.** The outcome catalogue began in June 2025 because we assumed that older versions were no longer kept. In fact kept versions go back to November 2023: 5,075 forecasts of 164 events start before June 2025, among them 118 of the 380 first forecasts. For these the code found no earthquakes and counted every forecast as a miss. That made the forecasts look worse than they were. The error was noticed after the test run, because the number of expected events was higher than in Dexter's paper. The invalid outputs are kept in `results/invalid/`.
+
+Changes:
+1. The outcome catalogue now starts in October 2023. The code stops if a scored window is not covered.
+2. Past activity now ends in September 2023, before the first scored forecast. It used to run to December 2024 and so contained some of the outcomes.
+3. The same resampling draws are reused between intervals, for speed.
+
+Predictions and pass rules stay as they were. Because the test part was run once with wrong outcomes, and the predictions were chosen from exploration scores with the same error, the corrected run is not a clean blind test. It is reported as a corrected run, with exploration and test parts shown side by side.

@@ -1,6 +1,6 @@
 """Two simple rivals for the published probabilities.
 
-background: earthquakes in the same circle, 2005 to 2024, as a steady rate.
+background: earthquakes in the same circle, 2005 to September 2023, as a steady rate.
 formula:    background plus the generic aftershock formula of Reasenberg and Jones with their California values,
             using only the mainshock's magnitude and time. Nothing is fitted to the sequence.
 """
@@ -11,12 +11,12 @@ import numpy as np
 from score import R_EARTH, boot, ms
 
 A, B, P, C = -1.67, .91, 1.08, .05
-YEARS = 20.0
+YEARS = 18.75            # January 2005 to September 2023: ends before the first scored forecast
 
 
 @functools.lru_cache(maxsize=None)
 def _history(path):
-    rows = [(float(r["latitude"]), float(r["longitude"]), float(r["mag"])) for r in csv.DictReader(open(path, encoding="utf8")) if r["type"] == "earthquake" and r["mag"]]
+    rows = [(float(r["latitude"]), float(r["longitude"]), float(r["mag"])) for r in csv.DictReader(open(path, encoding="utf8")) if r["type"] == "earthquake" and r["mag"] and r["time"] < "2023-10"]
     return np.array(rows, float).reshape(-1, 3)
 
 

@@ -49,6 +49,8 @@ def cells(F, cat, withdrawn, why):
                     why["window missing"] += 1; continue
                 if w["end"] > END:
                     why["window not over"] += 1; continue
+                if w["start"] < cat.t[0] or w["end"] > cat.t[-1] + 864e5:
+                    raise SystemExit(f"the outcome catalogue does not cover {e} {k}")
                 if w["start"] < r["created"] - 60e3:
                     why["window starts before the forecast"] += 1; continue
                 got = cat.mags(p["regionCenterLat"], p["regionCenterLon"], p["regionRadius"], w["start"], w["end"])
