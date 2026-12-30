@@ -7,7 +7,7 @@ import numpy as np
 import audit
 from audit import END, MAGS, WINDOWS, cells, load
 from rivals import background, formula, logscore, past
-from score import Catalogue
+from score import R_EARTH, Catalogue
 
 DAY = 864e5
 
@@ -83,8 +83,18 @@ def gap(A, B_, B=4000):
     return {"est": round(float(S[0].sum() / S[1].sum() - S[2].sum() / S[3].sum()), 4), "ci": [round(float(v), 4) for v in np.percentile(x, [2.5, 97.5])]}
 
 
+def km(la1, lo1, la2, lo2):
+    a, b, d = math.radians(la1), math.radians(la2), math.radians(lo1 - lo2)
+    return 2 * R_EARTH * math.asin(min(1, math.sqrt(math.sin((a - b) / 2) ** 2 + math.cos(a) * math.cos(b) * math.sin(d / 2) ** 2)))
+
+
 def prepare(which):
-    why = Counter(); F = load("data/forecasts.jsonl.gz", which, why); M = json.load(open("data/mainshocks.json", encoding="utf8"))
+    why = Counter(); F = []; M = json.load(open("data/mainshocks.json", encoding="utf8"))
+    for r in load("data/forecasts.jsonl.gz", which, why):
+        m, p = M[r["event"]], r["par"]; d = km(m["lat"], m["lon"], p["regionCenterLat"], p["regionCenterLon"])
+        if r["created"] < m["t"] or (d > 200 and d > p["regionRadius"]):       # filed under the wrong earthquake
+            why["forecasts of another earthquake"] += 1; continue
+        F.append(r)
     cat = Catalogue.read("data/catalogue/*.csv"); W = {e for e, m in M.items() if m["withdrawn"]}
     C = cells(F, cat, W, why); order = {}
     for r in sorted(F, key=lambda r: (r["event"], r["created"])):
@@ -109,7 +119,7 @@ def widened(first, cat, group, m, extra, window="month", magshift=0.0):
     p, y, g = [], [], []
     for e, r in first.items():
         w, q = r["w"].get(window), r["par"]
-        if not w or w["end"] > END or m < (q.get("Mcat") or 0) or e not in group:
+        if not w or w["end"] > END or w["start"] < r["created"] - 60e3 or m < (q.get("Mcat") or 0) or e not in group:
             continue
         d, fl, la, lo, R = (w["end"] - w["start"]) / DAY, max(q.get("Mcat") or 4.5, 3.0), q["regionCenterLat"], q["regionCenterLon"], q["regionRadius"]
         ring = 0
@@ -125,7 +135,7 @@ def larger(first, cat, group, window):
     p, y, g, who = [], [], [], []
     for e, r in first.items():
         w, q = r["w"].get(window), r["par"]
-        if not w or w["end"] > END or w["above"] is None or e not in group:
+        if not w or w["end"] > END or w["start"] < r["created"] - 60e3 or w["above"] is None or e not in group:
             continue
         hit = bool((cat.mags(q["regionCenterLat"], q["regionCenterLon"], q["regionRadius"], w["start"], w["end"]) >= w["above_mag"]).any())
         p.append(w["above"]); y.append(float(hit)); g.append(group[e]); who += [e] if hit else []

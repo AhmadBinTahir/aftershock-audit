@@ -14,3 +14,9 @@ def test_withdrawn_forecast_is_still_read():
 
 def test_reissued_forecast_is_live():
     assert not withdrawn(mk(GONE, dict(UP, updateTime=3))) and not withdrawn(mk())
+
+
+def test_days_until_removal():
+    from collect import removed
+    d = mk(dict(GONE, updateTime=2 * 86400000), UP); d["properties"]["time"] = 0
+    assert removed(d) == 2 and removed(mk(UP)) is None

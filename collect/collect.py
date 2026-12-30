@@ -46,6 +46,12 @@ def withdrawn(detail):
     return bool(v) and max(v, key=lambda o: o["updateTime"])["status"] == "DELETE"
 
 
+def removed(detail):
+    """Days from the earthquake to the withdrawal of its forecast."""
+    v = detail["properties"]["products"].get("oaf", [])
+    return round((max(o["updateTime"] for o in v) - detail["properties"]["time"]) / 864e5, 3) if withdrawn(detail) else None
+
+
 def main(out):
     for d in ("detail", "catalogue", "history"):
         os.makedirs(f"{out}/{d}", exist_ok=True)
@@ -58,7 +64,7 @@ def main(out):
     M = {}
     for i, d in D.items():
         (lon, lat, depth), p = d["geometry"]["coordinates"], d["properties"]
-        M[i] = dict(t=p["time"], lat=lat, lon=lon, depth=depth, mag=p["mag"], place=p["place"], net=p["net"], title=p["title"], type=p["type"], withdrawn=withdrawn(d))
+        M[i] = dict(t=p["time"], lat=lat, lon=lon, depth=depth, mag=p["mag"], place=p["place"], net=p["net"], title=p["title"], type=p["type"], withdrawn=withdrawn(d), removed_after_days=removed(d))
         save(f"{out}/history/{i}.csv", lambda: get(API, format="csv", starttime="2005-01-01", endtime="2025-01-01", minmagnitude=2.95, latitude=lat, longitude=lon, maxradiuskm=150, limit=20000))
     json.dump(M, open(f"{out}/mainshocks.json", "w", encoding="utf8"), indent=0)
     y, m = 2023, 10        # before the earliest kept forecast

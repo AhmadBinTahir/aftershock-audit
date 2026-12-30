@@ -61,3 +61,9 @@ Changes:
 3. The same resampling draws are reused between intervals, for speed.
 
 Predictions and pass rules stay as they were. Because the test part was run once with wrong outcomes, and the predictions were chosen from exploration scores with the same error, the corrected run is not a clean blind test. It is reported as a corrected run, with exploration and test parts shown side by side.
+
+# Correction 2, 30 December 2026, after an independent re-scoring
+
+1. A few files are stored under the wrong earthquake: two first forecasts were made before their supposed mainshock and describe an earthquake on another continent. Forecasts made before the mainshock, or whose centre is more than 200 km away with the mainshock outside the circle, are now left out.
+2. The wider-circle and larger-earthquake scores now also leave out windows that began before the forecast was made, as the main score did.
+3. H10 is kept as registered. But "withdrawn" mixes two things: forecasts removed early, and forecasts that expired about two years after the mainshock. Later analyses separate them at 700 days.

@@ -9,7 +9,7 @@ from main import prepare, tail
 F, C, first, M, cat, why = prepare("all"); rows = []
 for e, r in first.items():
     p, w = r["par"], r["w"].get("month")
-    if not 100 < M[e]["lon"] < 160 or not w or w["end"] > END or 5 < (p.get("Mcat") or 0):
+    if not (140 < M[e]["lon"] < 150 and 10 < M[e]["lat"] < 25) or not w or w["end"] > END or w["start"] < r["created"] - 60e3 or 5 < (p.get("Mcat") or 0):
         continue
     q = [b[1] for b in w["bins"] if b[0] == 5][0]
     rows.append([q, M[e]["depth"]] + [int((cat.mags(p["regionCenterLat"], p["regionCenterLon"], k, w["start"], w["end"]) >= 5).any()) for k in (10, 20, 30, 50, 100)])
